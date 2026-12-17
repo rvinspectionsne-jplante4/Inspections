@@ -54,7 +54,6 @@ def success(request):
 
 def contact(request):
     if request.method == "POST":
-
         form = ContactForm(request.POST)
         #print(request.POST)
         if form.is_valid():
